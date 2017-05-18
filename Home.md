@@ -25,7 +25,8 @@ Apart from showing a problem, it might be useful for developers who want to crea
  c. the portbase, e.g. 8000
 5. Once the domain has been created, go to the admin console (e.g. localhost:8048) and deploy the application.
 the war is located at <local_maven_repository>/nl/example/application/example/1.0.0-SNAPSHOT/example-1.0.0-SNAPSHOT
-6. You can now test the application by going to the swagger documentation found at http://localhost:8080/example/api-docs/index.html
+6. Run the DDLGenerateIT test to generate the database tables
+7. You can now test the application by going to the swagger documentation found at http://localhost:8080/example/api-docs/index.html
 
 #Problem 
 To show the problem, I have created 3 REST endpoints:
